@@ -43,6 +43,7 @@ While Shopify remains a market standard, many brands seek alternatives to reduce
 * **[Squarespace](https://www.squarespace.com/)** — Design-focused hosted builder best for boutique stores, creators, and brands prioritizing aesthetic portfolios over complex catalogs.
 * **[Ecwid](https://www.ecwid.com/)** — An embeddable store widget that plugs into existing websites (WordPress, Joomla, Tumblr) with multi-channel marketplace syncing.
 * **[Shift4Shop](https://www.shift4shop.com/)** — Turnkey hosted platform offering a free tier if using their internal payment processor, with standard inventory and SEO management.
+* **[PlatformDTC](https://platformdtc.com/agents/connect-your-own-agent)** — Hosted direct-to-consumer store platform with an MCP server so AI assistants can manage products, orders, discounts, payments, shipping and reports; no plan fee, 2.9% + $0.30 per card sale.
 
 ---
 
